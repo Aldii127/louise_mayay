@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Louise Mayay - Premium luxury fashion for the modern sophisticate. Discover our exquisite collections for men and women.">
+    <title>Louise Mayay | Luxury Fashion</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <p>Free shipping on orders over $200</p>
+                <div class="top-links">
+                    <a href="#">Store Locator</a>
+                    <a href="#">Contact</a>
+                    <div class="language-currency">
+                        <select id="language">
+                            <option value="en">EN</option>
+                            <option value="fr">FR</option>
+                        </select>
+                        <select id="currency">
+                            <option value="usd">USD</option>
+                            <option value="eur">EUR</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </nav>
+                <div class="logo">
+                    <a href="index.html">LOUISE MAYAY</a>
+                </div>
+                <div class="header-icons">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#"><i class="far fa-user"></i></a>
+                    <a href="#"><i class="far fa-heart"></i></a>
+                    <a href="#" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="hero-slide active" style="background-image: url('img/bacgroundd23.png');">
+            <div class="hero-content">
+                <h1>Spring Collection 2053</h1>
+                <p>Discover the essence of modern elegance</p>
+                <a href="#" class="btn">Shop Now</a>
+            </div>
+        </div>
+        <div class="hero-slide" style="background-image: url('images/hero-2.jpg');">
+            <div class="hero-content">
+                <h1>Luxury Redefined</h1>
+                <p>Timeless pieces for the sophisticated wardrobe</p>
+                <a href="#" class="btn">Explore</a>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev-slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="next-slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="slider-dots"></div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <a href="#">
+                        <img src="img/fasw.png" alt="Women's Collection">
+                        <div class="category-overlay">
+                            <h3>Women</h3>
+                            <p>View Collection</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="category-card">
+                    <a href="#">
+                        <img src="img/fasm.png" alt="Men's Collection">
+                        <div class="category-overlay">
+                            <h3>Men</h3>
+                            <p>View Collection</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="category-card">
+                    <a href="#">
+                        <img src="img/20250801_1009_Elegant Luxury Showcase_simple_compose_01k1hskh7yfgsrz7ta48pz5b8g.png" alt="Accessories">
+                        <div class="category-overlay">
+                            <h3>Accessories</h3>
+                            <p>View Collection</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">New Arrivals</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="products-grid">
+                <!-- Product cards will be loaded here via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section class="brand-story">
+        <div class="container">
+            <div class="story-content">
+                <h2>The Louise Mayay Story</h2>
+                <p>Founded in 2025, Louise Mayay represents the pinnacle of luxury fashion, combining timeless elegance with contemporary design. Each piece is crafted with meticulous attention to detail, using only the finest materials.</p>
+                <a href="#" class="btn-outline">Discover More</a>
+            </div>
+            <div class="story-image">
+                <img src="img/20250801_1020_Old-Money Elegance_simple_compose_01k1ht5ex4ehw9ckwjf735xgjw.png" alt="Louise Mayay Brand Story">
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join Our Newsletter</h2>
+                <p>Subscribe to receive updates, access to exclusive offers, and be the first to know about new arrivals.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>LOUISE MAYAY</h3>
+                    <p>Elevating everyday style with luxurious, thoughtfully designed fashion for the modern individual.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Louise Mayay. All rights reserved.</p>
+                <div class="payment-methods">
+                    <img src="images/visa.png" alt="Visa">
+                    <img src="images/mastercard.png" alt="Mastercard">
+                    <img src="images/amex.png" alt="American Express">
+                    <img src="images/paypal.png" alt="PayPal">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-overlay"></div>
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="logo">LOUISE MAYAY</div>
+            <button class="close-mobile-menu"><i class="fas fa-times"></i></button>
+        </div>
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Sale</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-menu-footer">
+            <div class="mobile-account-links">
+                <a href="#"><i class="far fa-user"></i> My Account</a>
+                <a href="#"><i class="far fa-heart"></i> Wishlist</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay"></div>
+    <div class="quick-view-modal">
+        <button class="close-modal"><i class="fas fa-times"></i></button>
+        <div class="modal-content">
+            <!-- Product details will be loaded here via JavaScript -->
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
